@@ -16,4 +16,3 @@ You don't have to put "int" in the parenthases
 17. (a && !b) || (!a && b)
 18. Yes, it is a two digit string. In this instance, it's "00".
 19. There's no difference
-20. 
